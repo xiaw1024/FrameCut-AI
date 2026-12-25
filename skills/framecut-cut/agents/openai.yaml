@@ -1,0 +1,4 @@
+interface:
+  display_name: "时间线与转场"
+  short_description: "定位帧序工程的有效切点，调整片段节奏并为相邻镜头设计转场"
+  default_prompt: "请用 $framecut-cut 在第一个和第二个镜头之间加 0.4 秒交叉溶解。"

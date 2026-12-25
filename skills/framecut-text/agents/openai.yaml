@@ -1,0 +1,4 @@
+interface:
+  display_name: "标题与字幕"
+  short_description: "区分主副标题与对白字幕，按图层调整文字样式、渐变和动画"
+  default_prompt: "请用 $framecut-text 把标题已有的渐变改成从左到右，保留原配色，其他文字不变。"

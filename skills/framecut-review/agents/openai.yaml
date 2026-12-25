@@ -1,0 +1,4 @@
+interface:
+  display_name: "成片检查与交付"
+  short_description: "核对时间线空档、声音与字幕风险，分清成片检查和导出预检"
+  default_prompt: "请用 $framecut-review 检查成片，列出需要回看的位置和建议。"

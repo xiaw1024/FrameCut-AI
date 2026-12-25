@@ -1,0 +1,4 @@
+interface:
+  display_name: "调色与画面"
+  short_description: "为帧序镜头选择调色与特效方案，协调构图、关键帧及已有画面层"
+  default_prompt: "请用 $framecut-look 给第二个镜头加 35% 的青橙电影滤镜，保留现有特效。"

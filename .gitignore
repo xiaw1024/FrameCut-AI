@@ -1,0 +1,14 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.local/
+*.log
+*.tsbuildinfo
+/video-editor-*.zip
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx

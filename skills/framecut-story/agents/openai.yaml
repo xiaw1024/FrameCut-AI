@@ -1,0 +1,4 @@
+interface:
+  display_name: "文稿与精剪"
+  short_description: "结合授权文稿与镜头长度梳理叙事，按完整原话组接采访片段"
+  default_prompt: "请用 $framecut-story 根据共享文稿把采访精剪成 30 秒，保留结论和必要的限定条件。"

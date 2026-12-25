@@ -1,0 +1,20 @@
+Local portrait segmentation assets
+==================================
+MediaPipe Tasks Vision from Google / The MediaPipe Authors.
+Unmodified runtime files from @mediapipe/tasks-vision 0.10.21 (Apache-2.0).
+Source https://github.com/google-ai-edge/mediapipe
+Package https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-0.10.21.tgz
+Only the ES module and SIMD WebAssembly runtime are distributed here.
+
+SelfieSegmenter (general, input 256 x 256, float16 v1) from Google.
+Unmodified official model, Apache License 2.0 per its model card.
+Source https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/float16/1/selfie_segmenter.tflite
+Model card https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Selfie%20Segmentation.pdf
+Usage https://developers.google.com/edge/mediapipe/solutions/vision/image_segmenter
+License text is provided in LICENSE.txt.
+
+SHA-256 hashes
+191ac9529ae506ee0beefa6b2c945a172dab9d07d1e802a290a4e4038226658b  selfie_segmenter.tflite
+40f4123dfcd75cfa58add046919cc6f52fde66f009ff582997c09ba54c6ba27c  vision_bundle.mjs
+4a97e2520ba506c680ecd6ba6acfb146888afa0e2746d57f205352bc6ebb82eb  vision_wasm_internal.js
+f00ec4731faa23b3e714d00e88d4d10e2df5c0a427d3a2b4ae6e3526fdd14ef7  vision_wasm_internal.wasm

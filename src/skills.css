@@ -1,0 +1,27 @@
+.ai-skill-toggle{flex:none;gap:4px;padding:4px 6px;font-size:11px;white-space:nowrap;color:#b4bcc7;border-radius:5px}
+.ai-skill-toggle:hover,.ai-skill-toggle[data-pinned=true]{background:#1d3939;color:var(--accent)}
+.ai-skill-toggle span{max-width:8em;overflow:hidden;text-overflow:ellipsis}
+.ai-skill-toggle[data-off=true]{color:#939ba8}
+.ai-skills h3,.ai-skills summary,.ai-skill-icon{display:flex;align-items:center;gap:6px}
+.ai-skills h3 svg,.ai-skill-card[data-active=true] .ai-skill-pick{color:var(--accent)}
+.ai-skills h3 small{font-weight:400}
+.ai-skills .ai-skill-hint{padding:8px 10px;border-radius:7px;background:#22272c}
+.ai-skill-list{display:grid;gap:8px}
+.ai-skill-card{background:#202329;border:1px solid #32363c;border-radius:9px}
+.ai-skill-card:hover{border-color:#4b555f}
+.ai-skill-card[data-active=true]{border-color:#377a70;background:#1d302e}
+.ai-skill-pick{display:grid;grid-template-columns:30px minmax(0,1fr) 15px;gap:10px;align-items:start;padding:11px 11px 5px;text-align:left;width:100%}
+.ai-skill-icon{border:1px solid #34554f;background:#213937;color:#75d3c1;border-radius:8px;height:30px;justify-content:center}
+.ai-skill-pick>svg{margin-top:3px;opacity:.6}
+.ai-skill-pick:hover>svg,.ai-skill-card[data-active=true] .ai-skill-pick>svg{color:var(--accent);opacity:1}
+.ai-skill-pick strong{display:block;font-size:12.5px;line-height:1.5;margin-bottom:3px}
+.ai-skill-pick small{display:block}
+.ai-skill-card summary{margin-left:40px;cursor:pointer;list-style:none;color:#9aafbc;font-size:11px}
+.ai-skill-card summary::-webkit-details-marker{display:none}
+.ai-skill-card summary:hover,.ai-skill-card details[open] summary{color:var(--accent)}
+.ai-skill-card details[open] summary svg{transform:rotate(180deg)}
+.ai-skill-card details{padding:0 11px 10px;line-height:1.65}
+.ai-skill-card p{margin:9px 0;color:#c5cbd5}
+.ai-skill-example{border-radius:6px;background:#171a1e;padding:8px 10px;margin-bottom:9px;color:#d5e7e6}
+@container(max-width:360px){.ai-skill-toggle{padding:4px}.ai-skill-toggle span{max-width:4em}.ai-compose-tools{gap:4px}}
+@container(max-width:310px){.ai-skill-toggle span{display:none}.ai-skill-toggle[data-pinned=true] span{display:block}.ai-quick-mode .ai-before-send{display:none}}

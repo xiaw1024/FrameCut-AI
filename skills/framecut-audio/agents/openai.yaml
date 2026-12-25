@@ -1,0 +1,4 @@
+interface:
+  display_name: "声音与混音"
+  short_description: "核对帧序工程的声音来源，调整片段音量、淡入淡出和音画分离"
+  default_prompt: "请用 $framecut-audio 把选中的音频片段调到 70% 音量，结尾淡出 0.5 秒。"

@@ -1,0 +1,40 @@
+dialog:has(.device-check) {width:min(630px,calc(100vw - 24px));max-height:calc(100dvh - 24px)}
+dialog[open]:has(.device-check) {display:flex;flex-direction:column;overflow:hidden}
+dialog:has(.device-check) .modal-title {flex:none}
+dialog:has(.device-check) .modal-body {overflow:auto;overscroll-behavior:contain;padding:15px 20px}
+.device-check {font-size:12px;color:#d7dbe5}
+.dc-summary {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 12px;border-radius:8px;background:#262931}
+.dc-stamp {color:#aeb5c4;font-size:11px;font-variant-numeric:tabular-nums;margin-bottom:2px}
+.dc-summary p {color:#f1f3f7;line-height:1.6}
+.dc-summary .btn {background:#30343d;border-color:#484d5a;gap:5px;padding-inline:10px}
+.dc-summary .btn:disabled svg {animation:dc-turn 1s linear infinite}
+@keyframes dc-turn {to{transform:rotate(1turn)}}
+.device-check section {margin-top:16px}
+.device-check h3,.dc-advanced summary {
+  display:flex;align-items:center;gap:7px;min-height:27px;color:#ecf0f7;font-size:13px;font-weight:600;
+}
+.device-check h3 svg,.dc-advanced summary svg {color:var(--accent);width:16px;height:16px}
+.dc-row {display:grid;grid-template-columns:191px minmax(0,1fr);column-gap:18px;align-items:baseline;padding:8px 0;border-bottom:1px solid #2e3139}
+.dc-item-head,.dc-state {display:flex;align-items:center}
+.dc-item-head {justify-content:space-between;gap:7px;color:#e4e6ec}
+.dc-state {gap:4px;font-size:11px;color:#a6aebb;white-space:nowrap}
+.dc-state[data-state=ok] {color:var(--accent)}
+.dc-state[data-state=limited] {color:#f4be68}
+.dc-state[data-state=unsupported] {color:#ff9a91}
+.dc-state svg {stroke-width:2}
+.dc-description {overflow-wrap:anywhere;color:#b9bfcb;line-height:1.5}
+.dc-description span {margin-left:.4em;color:#f0d2a3}
+.device-check .dc-note {margin:6px 0 0;color:#999fac;line-height:1.6;font-size:11px}
+.dc-advanced {margin-top:15px;border-top:1px solid #343843;padding-top:10px}
+.dc-advanced summary {cursor:pointer;list-style:none;min-height:31px}
+.dc-advanced summary::-webkit-details-marker {display:none}
+.dc-advanced summary span {margin-left:auto;color:#afb4bd;font-size:11px;font-weight:400}
+.dc-advanced[open] summary svg {transform:rotate(90deg)}
+@media(max-width:550px) {
+  dialog:has(.device-check) .modal-body {padding:12px 14px}
+  .dc-row {grid-template-columns:minmax(0,1fr);row-gap:4px}
+  .dc-summary {flex-wrap:wrap;gap:8px}
+  .dc-summary .btn {width:100%}
+  .dc-state {font-size:12px}
+  .dc-description {font-size:11.5px}
+}

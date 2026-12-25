@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.vedit binary
+*.wasm binary
+*.tflite binary
+*.gz binary
+public/asr/vosk.worker.js -text
+public/cutout/*.js -text
+public/cutout/*.mjs -text

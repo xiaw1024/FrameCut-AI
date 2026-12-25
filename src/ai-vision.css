@@ -1,0 +1,29 @@
+.vision-panel,.vision-panel .vs-stack,.vs-results {display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.vision-panel {font-size:12px;overflow-wrap:anywhere}
+.vision-panel .vs-heading,.vs-row,.vs-check,.vs-stats,.vs-tags,.vs-item {display:flex;align-items:center;gap:7px}
+.vision-panel .vs-heading svg {color:var(--accent)}
+.vs-heading span,.vs-check span,.vision-panel p,.vs-ellipsis,.vs-item small,.vs-item time,.vs-stats {color:var(--muted);font-size:11px;line-height:1.56}
+.vs-heading span,.vs-check span {margin-left:auto}
+.vision-panel select {flex:1 1 0;padding:5px 7px;min-width:0;background:#24262d;border-radius:6px;border:1px solid #373941}
+.vision-panel input[type=checkbox],.vision-panel progress {accent-color:var(--accent)}
+.vision-panel progress,.vision-panel input[type=range] {min-width:0;flex:1}
+.vs-check {flex-wrap:wrap;cursor:pointer}
+.vision-panel .btn {font-size:12px;padding-inline:6px}
+.vision-panel .vs-row .btn {flex:auto}
+.vs-stats {justify-content:space-between;flex-wrap:wrap;padding-block:9px;border-block:1px solid var(--line)}
+.vs-stats strong {font-size:12px;color:#e9ecf0}
+.vision-panel .vs-warn {color:#efbf86}
+.vision-panel .vs-tools {background:#202329;border:1px solid #32363d;padding:9px;border-radius:7px}
+.vs-tools .vs-row {flex-wrap:wrap}
+.vision-panel .search {width:100%}
+.vs-tags {gap:5px;flex-wrap:wrap}
+.vs-tags button {font-size:11px;padding:3px 7px;border-radius:5px;background:#292b32;color:#c6c9ce}
+.vs-tags button[aria-pressed=true] {background:#214340;color:var(--accent)}
+.vs-results {gap:5px}
+.vs-item {border:1px solid var(--line);border-radius:7px;padding:5px;text-align:left;min-width:0}
+.vs-item:hover,.vs-tags button:hover {background:#33353d}
+.vs-item img {object-fit:contain;border-radius:4px;background:#0e1012;max-width:36%;flex:none}
+.vs-item>span {display:grid;gap:1px;min-width:0}
+.vs-item strong,.vs-ellipsis {text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+.vs-item strong {font-size:12px;font-weight:500}
+.vs-item time {font-family:Consolas,monospace}

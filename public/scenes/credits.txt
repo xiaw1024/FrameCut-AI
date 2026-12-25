@@ -1,0 +1,7 @@
+帧序示例工程 · 摄影素材来源
+以下照片取自 Unsplash，应用使用本地文件。下载地址由 Unsplash 提供，图片按 1920 × 1080 请求。
+日照金山 https://images.unsplash.com/photo-1493246507139-91e8fad9978e
+海面微光 https://images.unsplash.com/photo-1518837695005-2083093ee35b
+云雾山谷 https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05
+雪夜星河 https://images.unsplash.com/photo-1519681393784-d120267933ba
+https://unsplash.com/license

@@ -1,0 +1,39 @@
+.cutout-switch {
+  display: grid;
+  grid-template-columns: .64fr 1.2fr 1.2fr;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 7px;
+  background: #14161a;
+  margin: 6px 0;
+}
+.cutout-switch button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 29px;
+  font-size: 12px;
+  color: #abb0ba;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+.cutout-switch button:hover:enabled { color: white; background: #272a30; }
+.cutout-switch button[aria-pressed=true] { color: var(--accent); background: #28403e; }
+.cutout-switch svg { width: 14px; height: 14px; }
+.cutout-hint, .cutout-failure { margin: 9px 0 1px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.cutout-failure { display: flex; color: #ffb88e; align-items: center; gap: 8px; }
+.cutout-keys { display: flex; gap: 6px; align-items: center; margin: 10px 0 4px; }
+.cutout-keys .btn { flex: 1; padding: 0 5px; }
+.cutout-keys .btn[aria-pressed=true] { border-color: var(--accent); color: var(--accent); background: #213633; }
+.cutout-keys i { width: 10px; height: 10px; border-radius: 50%; }
+.cutout-swatch { border-radius: 5px; border: 1px solid var(--line); padding: 3px; }
+.cutout-swatch input { display: block; width: 25px; height: 22px; padding: 0; cursor: pointer; }
+.cutout-swatch input::-webkit-color-swatch-wrapper { padding: 0; }
+.cutout-swatch input::-webkit-color-swatch { border: none; border-radius: 3px; }
+.cutout-invert input { accent-color: var(--accent); cursor: pointer; }
+@media (prefers-reduced-motion: no-preference) {
+  .cutout-spinner { animation: cutout-spin 1s linear infinite; }
+  @keyframes cutout-spin { to { transform: rotate(360deg); } }
+}
+@container (max-width: 260px) { .cutout-switch svg { display:none; } }

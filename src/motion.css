@@ -1,0 +1,33 @@
+.motion-tools{border-bottom:1px solid var(--line)}
+.stage .btn.preview-retry{position:absolute;z-index:5;top:12px;left:50%;transform:translateX(-50%);color:#ffdfad;background:#382f27}
+.samples .btn.picture-example{font-size:12px;margin-top:14px;color:#cdd6df}
+.motion-tabs{display:flex;gap:4px;padding:10px 12px}
+.motion-tabs button{display:flex;align-items:center;justify-content:center;flex:1;min-width:0;gap:5px;font-size:12px;line-height:30px;color:#d3d6de;border-radius:5px;background:#292c33;position:relative}
+.motion-tabs button svg{width:14px;height:14px}
+.motion-tabs button.is-used::after{content:"";position:absolute;right:3px;top:3px;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+.motion-tabs button:hover,.pip-library button:hover{background:#343841}
+.motion-tabs button[aria-expanded=true]{color:var(--accent);background:#213b3b}
+.motion-tools .group{border:0;padding-top:0}
+.key-editor h3 small{color:var(--muted);font:11px Consolas,monospace;margin-left:2px}
+.motion-tools .key-editor p,.picture-settings p{font-size:11px;color:var(--muted);line-height:1.65;margin:6px 0 2px}
+.key-editor .button-set{gap:2px}
+.key-editor .icon[aria-pressed=true]{color:var(--accent)}
+.key-presets,.pip-library{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:10px}
+.pip-docks{display:flex;gap:3px;margin:6px 0}
+.pip-docks .btn,.key-presets .btn{padding:0;flex:1;font-size:11px;min-width:0;height:27px}
+.pip-docks .btn[aria-pressed=true]{color:var(--accent);background:#243f40;border-color:#378781}
+.key-strip{position:relative;cursor:crosshair;height:24px;margin:6px 9px;touch-action:none;background:linear-gradient(#424752,#424752) center/100% 2px no-repeat}
+.key-strip button{display:grid;place-items:center;position:absolute;top:0;bottom:0;width:17px;transform:translateX(-50%);cursor:ew-resize;color:#d2dae7}
+.key-head{position:absolute;top:1px;height:22px;width:1px;background:var(--accent)}
+.key-strip button[aria-pressed=true],.key-strip button:hover{color:var(--accent)}
+.key-strip button svg{filter:drop-shadow(0 0 1px #111)}
+.pip-library{max-height:160px;overflow:auto}
+.pip-library.backdrops{max-height:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pip-library button{border-radius:4px;overflow:hidden;font-size:11px;color:#c4c8d2;background:#262930}
+.pip-library img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.pip-library span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:4px}
+.tl-diamond{position:absolute;z-index:3;bottom:3px;width:14px;height:14px;transform:translateX(-50%);display:grid;place-items:center;cursor:pointer}
+.tl-diamond::after{content:"";width:7px;height:7px;transform:rotate(45deg);background:white;border:1px solid #16191e;box-shadow:0 0 3px #111}
+.tl-diamond:hover::after,.tl-diamond.current::after{background:var(--accent);border-color:#101e1c}
+@container(max-width:275px){.motion-tabs{padding:8px;gap:3px}.motion-tabs button{font-size:11px;gap:3px}.motion-tabs button svg{width:12px}.key-presets,.pip-library{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container(max-width:216px){.motion-tabs button{flex-direction:column;line-height:16px;padding-block:5px}.motion-tabs button svg{width:15px}.key-editor .button-set .icon{width:22px}.key-editor .row{font-size:11px}}
